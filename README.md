@@ -1,4 +1,4 @@
-# babysree
+# Baby Sree Gangarapu
 # 💫 About Me:
 Hi, I'm Baby Sree Gangarapu, a CSE (AI) undergraduate at Amrita Vishwa Vidyapeetham, Coimbatore. <br>I am passionate about Artificial Intelligence and enjoy building intelligent systems that solve real-world problems. <br>I’m continuously exploring new technologies and improving my skills in machine learning and software development.
 
